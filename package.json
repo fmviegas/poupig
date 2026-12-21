@@ -10,8 +10,9 @@
   },
   "devDependencies": {
     "prettier": "3.9.6",
+    "ts-node": "^10.9.2",
     "turbo": "^2.11.17",
-    "typescript": "7.0.2"
+    "typescript": "^5"
   },
   "engines": {
     "node": ">=24"
@@ -24,6 +25,7 @@
   },
   "workspaces": [
     "apps/*",
+    "modules/*",
     "packages/*"
   ]
 }
